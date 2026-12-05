@@ -1,0 +1,1 @@
+const out=document.getElementById('out');document.getElementById('save').onclick=()=>{const v=document.getElementById('name').value;localStorage.setItem('name',v);document.cookie='name='+encodeURIComponent(v)+'; path=/';render();};function render(){out.textContent='localStorage: '+(localStorage.getItem('name')||'-')+' | cookie: '+(document.cookie||'-');}render();
